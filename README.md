@@ -1,22 +1,3 @@
-<div align="center">
-  <img src="./header-banner.svg" width="100%" alt="Aaditi's House of Banaras Header Banner" />
-</div>
-
-<br/>
-
-<div align="center">
-
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Website-Visit_Storefront-7a1722?style=for-the-badge&labelColor=d4a017)](https://kanak0091.github.io/web-dev-capstone/)
-![HTML5](https://img.shields.io/badge/HTML5-Semantic_Markup-7a1722?style=for-the-badge&logo=html5&logoColor=ffe8a3)
-![CSS3](https://img.shields.io/badge/CSS3-Grid_&_Flexbox-9b1d2c?style=for-the-badge&logo=css3&logoColor=ffe8a3)
-![Responsive](https://img.shields.io/badge/Design-Responsive_UI-d4a017?style=for-the-badge&labelColor=222222)
-
-**Crafted with heritage & code by [Kanak](https://github.com/Kanak0091) | Web Development Lab 5 Capstone**
-
-</div>
-
----
-
 ## ✨ About the Project
 
 > *"From Weaver's Heart to Your Home — Pure Banaras Craft."*
