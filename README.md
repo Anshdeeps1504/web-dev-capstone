@@ -62,11 +62,4 @@ web-dev-capstone/
 
 ```
 
-## 🚀 Run Locally
 
-1. **Clone the repository:** `git clone [https://github.com/Kanak0091/web-dev-capstone.git](https://github.com/Kanak0091/web-dev-capstone.git)`
-
-
-<div align="center">
-  <img src="./footer-banner.svg" width="100%" alt="Aaditi's House of Banaras Footer Banner" />
-</div>
